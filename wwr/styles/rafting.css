@@ -480,3 +480,50 @@ footer p {
     padding-bottom: 6px;
 }
 
+.home-info-box p {
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+/* Newsletter section */
+.newsletter-box {
+    background-color: #ffffff;
+    border: 1px solid var(--secondary-color);
+    margin-bottom: 20px;
+    padding-bottom: 24px;
+}
+
+.newsletter-box > p {
+    text-align: center;
+    padding: 16px 28px 4px;
+    font-size: 0.95rem;
+}
+
+.newsletter-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 16px;
+    align-items: end;
+    padding: 16px 28px 0;
+}
+
+.newsletter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.newsletter-filed label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--primary-color);
+}
+
+.newsletter-field input {
+    width: 100%;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid #4a5568;
+    border-radius: 4px;
+    font: inherit;
+    background-color: #ffffff;
+}
