@@ -418,8 +418,9 @@ footer p {
 
 .home-card img {
     width: 100%;
-    height: 240px;
+    height: 280px;
     object-fit: cover;
+    object-position: center 25%;
     display: block;
 }
 
