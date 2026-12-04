@@ -427,9 +427,10 @@ footer p {
     font-family: var(--heading-font);
     font-size: 0.9rem;
     font-weight: 700;
+    color: #FFFFFF;
     background-color: var(--secondary-color);
     text-align: center;
-    padding: 8px;
+    padding: 10px;
 }
 
 .hero h1 {
