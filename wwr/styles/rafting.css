@@ -562,3 +562,50 @@ footer p {
     font: inherit;
     background-color: #ffffff;
 }
+
+@media (max-width: 768px) {
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        padding: 16px 20px;
+    }
+
+    header img {
+        justify-self: center;
+        margin-right: 0;
+    }
+
+    header nav {
+        margin-right: 0;
+    }
+
+    .hero h1 {
+        font-size: 1.35rem;
+        padding: 12px 16px;
+    }
+
+    .hero article.home-hero-cta {
+        width: 92%;
+        padding: 16px;
+    }
+
+    .home-grid {
+        grid-template-columns: 1fr;
+        padding: 20px 16px 0;
+    }
+
+    .newsletter-form {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .socialmedia {
+        justify-content: center;
+    }
+}
