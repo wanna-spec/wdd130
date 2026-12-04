@@ -437,10 +437,10 @@ footer p {
 
 .hero h1 {
     position: absolute;
-    top: 24px;
+    top: 0;
     left: 0;
     width: 100%;
-    padding: 18px 24px;
+    padding: 14px 24px;
     text-align: center;
     opacity: 1;
     background-color: var(--hero-overlay);
