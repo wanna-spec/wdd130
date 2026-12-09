@@ -679,6 +679,20 @@ footer p {
     padding: 10px 14px;
 }
 
+.trips-table tbody tr:nth-child(even) {
+    background-color: #f4f7f6;
+}
+
+.trips-table tbody tr:hover {
+    background-color: rgba(251, 176, 64, 0.18);
+}
+
+.trips-table td:last-child {
+    font-family: var(--heading-font);
+    font-weight: 700;
+    color: var(--primary-color);
+    white-space: nowrap;
+}
 
 @media (max-width: 768px) {
     header {
@@ -725,4 +739,12 @@ footer p {
     .socialmedia {
         justify-content: center;
     }
+}
+
+.trip-grid {
+    grid-template-columns: 1fr;
+}
+
+.table-wrapper {
+    padding: 20px 16px 0;
 }
