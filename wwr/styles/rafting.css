@@ -465,11 +465,10 @@ footer p {
     margin-left: 24px;
     border: 1px solid var(--accent1-color);
 }
-.hero article.home-hero-cta {
+.hero .home-hero-cta {
     position: absolute;
     bottom: 28px;
     left: 50%;
-    right: auto;
     transform: translateX(-50%);
     width: 85%;
     max-width: 760px;
@@ -481,12 +480,11 @@ footer p {
     gap: 14px;
     background-color: var(--hero-box-bg);
     color: #ffffff;
-    border-left: none;
     border-top: 4px solid var(--accent1-color);
     border-radius: 6px;
 }
 
-.hero article.home-hero-cta p {
+.hero .home-hero-cta p {
     font-size: 1.05rem;
     margin: 0;
 }
@@ -708,7 +706,7 @@ footer p {
         padding: 12px 16px;
     }
 
-    .hero article.home-hero-cta {
+    .hero .home-hero-cta {
         width: 92%;
         padding: 16px;
     }
@@ -741,4 +739,3 @@ footer p {
     padding: 20px 16px 0;
     }
 }
-
