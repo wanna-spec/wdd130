@@ -21,7 +21,6 @@ body {
     background-color: #f4f7f6;
     color: #222;
     line-height: 1.5;
-    padding: 0;
 }
 
 header, main, footer {
@@ -180,7 +179,6 @@ h2 {
 
 .adventures figure {
     background-color: #FFFFFF;
-    border: none;
     text-align: center;
 }
 
@@ -366,13 +364,6 @@ footer p {
 }
 
 /* Hero CTA layout */
-.home-hero-cta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 24px;
-}
-
 .cta-link {
     display: inline-block;
     padding: 10px 20px;
@@ -442,7 +433,6 @@ footer p {
     width: 100%;
     padding: 10px 24px;
     text-align: center;
-    opacity: 1;
     background-color: var(--hero-overlay);
     color: #FFFFFF;
     font-family: var(--heading-font);
