@@ -598,6 +598,8 @@ footer p {
 .trip-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding: 24px 28px 0;
 }
 
 .trip-card {
@@ -677,6 +679,7 @@ footer p {
 
 .trips-table th, .trips-table td {
     padding: 10px 14px;
+    border: 1px solid var(--secondary-color);
 }
 
 .trips-table tbody tr:nth-child(even) {
@@ -739,12 +742,13 @@ footer p {
     .socialmedia {
         justify-content: center;
     }
-}
 
-.trip-grid {
+    .trip-grid {
     grid-template-columns: 1fr;
-}
+    }
 
 .table-wrapper {
     padding: 20px 16px 0;
+    }
 }
+
